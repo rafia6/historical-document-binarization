@@ -1,3 +1,11 @@
+*.bmp
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.dat
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
